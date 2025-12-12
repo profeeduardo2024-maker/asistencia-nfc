@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "454485691614",
+    "project_id": "presentes-agraria",
+    "storage_bucket": "presentes-agraria.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454485691614:android:9576103ef79c5c76ef464f",
+        "android_client_info": {
+          "package_name": "com.agro.nfcattendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDW1SNg8TaUu_rOHTtTDHzN-SBL6EgvoTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
